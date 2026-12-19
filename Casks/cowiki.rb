@@ -26,10 +26,9 @@ cask "cowiki" do
 
   caveats <<~EOS
     CoWiki Desktop is currently unsigned and unnotarized.
-    Recommended install command:
-      brew install --cask --no-quarantine wfnuser/tap/cowiki
-
-    If macOS Gatekeeper still blocks first launch, run:
+    If macOS Gatekeeper blocks first launch, allow it in:
+      System Settings → Privacy & Security → Open Anyway
+    Or clear the quarantine attribute manually:
       xattr -dr com.apple.quarantine "/Applications/CoWiki.app"
   EOS
 end
